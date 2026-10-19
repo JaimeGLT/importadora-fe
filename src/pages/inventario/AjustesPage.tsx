@@ -290,10 +290,10 @@ export function AjusteModal({
       style={{ background: 'rgba(45,43,42,0.45)' }}
       onClick={(e) => { if (e.target === e.currentTarget) onClose() }}
     >
-      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl w-full sm:max-w-lg overflow-hidden border border-[#E8E5E2]">
+      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl w-full sm:max-w-lg max-h-[92vh] sm:max-h-[90vh] overflow-y-auto border border-[#E8E5E2]">
 
         {/* Header */}
-        <div className="px-6 pt-5 pb-4 border-b border-[#E8E5E2]">
+        <div className="sticky top-0 z-10 bg-white px-6 pt-5 pb-4 border-b border-[#E8E5E2]">
           <div className="flex items-start gap-3">
             <div className={clsx(
               'h-10 w-10 rounded-xl flex items-center justify-center shrink-0 text-white',
@@ -552,9 +552,9 @@ function AjusteDetalleModal({ row, onClose }: { row: AjusteStockRow; onClose: ()
       style={{ background: 'rgba(45,43,42,0.45)' }}
       onClick={e => { if (e.target === e.currentTarget) onClose() }}
     >
-      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl w-full sm:max-w-md overflow-hidden border border-[#E8E5E2]">
+      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl w-full sm:max-w-md max-h-[92vh] sm:max-h-[90vh] overflow-y-auto border border-[#E8E5E2]">
         {/* Header */}
-        <div className="px-6 pt-5 pb-4 border-b border-[#E8E5E2]">
+        <div className="sticky top-0 z-10 bg-white px-6 pt-5 pb-4 border-b border-[#E8E5E2]">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <p className="font-mono font-bold text-[15px] text-[#2D2B2A] tracking-[0.05em]">{codigo}</p>
