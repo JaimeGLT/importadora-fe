@@ -2,15 +2,15 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://backend-importadora-production.up.railway.app/api/:path*"
+      "destination": "https://backend-importadora-production-47d122e0.up.railway.app/api/:path*"
     },
     {
       "source": "/graphql",
-      "destination": "https://backend-importadora-production.up.railway.app/graphql"
+      "destination": "https://backend-importadora-production-47d122e0.up.railway.app/graphql"
     },
     {
       "source": "/hubs/:path*",
-      "destination": "https://backend-importadora-production.up.railway.app/hubs/:path*"
+      "destination": "https://backend-importadora-production-47d122e0.up.railway.app/hubs/:path*"
     },
     {
       "source": "/(.*)",
