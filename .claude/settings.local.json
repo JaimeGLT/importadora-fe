@@ -11,7 +11,7 @@
       "Bash(npx vite:*)",
       "Bash(npm run:*)",
       "Bash(find C:UsersjaimeDesktopimportadora-fe/src/pages -type f -name *.tsx -o -name *.ts)",
-      "Bash(curl -s -X POST \"https://backend-importadora-production-47d122e0.up.railway.app/graphql/\" -H \"Content-Type: application/json\" -d '{\"query\":\"{ productos\\(first:1\\) { totalCount nodes { id nombre } } }\"}')",
+      "Bash(curl -s -X POST \"https://backend-importadora-production-3346.up.railway.app/graphql/\" -H \"Content-Type: application/json\" -d '{\"query\":\"{ productos\\(first:1\\) { totalCount nodes { id nombre } } }\"}')",
       "Bash(curl *)",
       "Bash(node -e ' *)",
       "Bash(./node_modules/.bin/tsc *)",
